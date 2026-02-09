@@ -1,2 +1,0 @@
-# Meksiko
-Card app Meksiko
